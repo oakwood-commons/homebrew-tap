@@ -3,7 +3,7 @@ cask "scafctl" do
   name "scafctl"
   desc "Declaratively discover data, shape configuration, and run portable workflows for humans and AI agents"
   homepage "https://scafctl.oakwood-commons.org"
-  version "0.50.0"
+  version "0.50.1"
 
   livecheck do
     skip "Auto-generated on release."
@@ -14,22 +14,22 @@ cask "scafctl" do
   on_macos do
     on_intel do
       url "https://github.com/oakwood-commons/scafctl/releases/download/v#{version}/scafctl_#{version}_Darwin_x86_64.tar.gz"
-      sha256 "425b50cbb9a05044fa6ee45fa768dad4aea37326d5f0c920f523c39e76f95d27"
+      sha256 "73c68083bfe2285d95054be55f56607490991dff0219d78531c596cc0103f5a9"
     end
     on_arm do
       url "https://github.com/oakwood-commons/scafctl/releases/download/v#{version}/scafctl_#{version}_Darwin_arm64.tar.gz"
-      sha256 "5d6e5a14257480cf8d5de787a253a90853efa167f8b499fd400d0757904ecdfe"
+      sha256 "a8db6cd71e2ee7809bc4c48ca86bf17588801c15a074a113c4aebea2b9bb2ded"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/oakwood-commons/scafctl/releases/download/v#{version}/scafctl_#{version}_Linux_x86_64.tar.gz"
-      sha256 "7d09f2594f1f54737e1f505ab0923629dbfa1630139115d5b72f13425a738a4c"
+      sha256 "68d49b0d000651cbfc0306081465d8fc556c8403c1c00fd73d4130115242889a"
     end
     on_arm do
       url "https://github.com/oakwood-commons/scafctl/releases/download/v#{version}/scafctl_#{version}_Linux_arm64.tar.gz"
-      sha256 "9a0900d548a23000ca07c077f812c272666c3c2ad29648f87ca822c948f6fd92"
+      sha256 "b9198618bc856ba6701ab2bef2adef8143cdef6f99009101fb1bdc42bbbc2bdd"
     end
   end
 
